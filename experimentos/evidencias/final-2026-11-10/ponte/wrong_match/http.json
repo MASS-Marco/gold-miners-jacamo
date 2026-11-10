@@ -1,0 +1,99 @@
+[
+  {
+    "method": "GET",
+    "path": "/agents",
+    "request": null,
+    "status": 200,
+    "response": {
+      "scout": {
+        "type": "JaCaMoAgent",
+        "uri": "http://127.0.0.1:18871/agents/scout",
+        "inbox": "http://127.0.0.1:18871/agents/scout/inbox"
+      },
+      "collector": {
+        "type": "JaCaMoAgent",
+        "uri": "http://127.0.0.1:18871/agents/collector",
+        "inbox": "http://127.0.0.1:18871/agents/collector/inbox"
+      },
+      "ponte": {
+        "type": "JaCaMoAgent",
+        "uri": "http://127.0.0.1:18871/agents/ponte",
+        "inbox": "http://127.0.0.1:18871/agents/ponte/inbox"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/agents/ponte/command",
+    "request": {
+      "c": ".term2string(Q,\"ready\"); .send(scout,askOne,Q,R,2000)"
+    },
+    "status": 200,
+    "response": {
+      "Q": "ready",
+      "R": "ready[source(scout)]"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/agents/ponte/command",
+    "request": {
+      "c": ".term2string(Q,\"discovery(G,R,X,Y,S,C)\"); .send(scout,askOne,Q,R,2000)"
+    },
+    "status": 200,
+    "response": {
+      "Q": "discovery(G,R,X,Y,S,C)",
+      "R": "discovery(ponte1,ore1,4,2,0,c1)[source(scout)]"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/agents/collector/inbox",
+    "request": {
+      "performative": "tell",
+      "sender": "ponte",
+      "receiver": "collector",
+      "content": "discovery(antiga,ore1,4,2,0,c1)",
+      "msgId": "gold-miners-wrong_match-1"
+    },
+    "status": 200,
+    "response": null
+  },
+  {
+    "method": "POST",
+    "path": "/agents/ponte/command",
+    "request": {
+      "c": ".term2string(Q,\"checked(G,S,c1,A)\"); .send(collector,askOne,Q,R,2000)"
+    },
+    "status": 200,
+    "response": {
+      "Q": "checked(G,S,c1,A)",
+      "R": "false"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/agents/ponte/command",
+    "request": {
+      "c": ".term2string(Q,\"checked(G,S,c1,A)\"); .send(collector,askOne,Q,R,2000)"
+    },
+    "status": 200,
+    "response": {
+      "Q": "checked(G,S,c1,A)",
+      "R": "checked(antiga,0,c1,false)[source(collector)]"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/agents/collector/inbox",
+    "request": {
+      "performative": "tell",
+      "sender": "ponte",
+      "receiver": "collector",
+      "content": "begin_case",
+      "msgId": "start-wrong_match"
+    },
+    "status": 200,
+    "response": null
+  }
+]

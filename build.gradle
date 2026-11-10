@@ -1,6 +1,6 @@
 plugins { id 'java' }
 group = 'br.ufsc.sma'
-version = '0.1.0'
+version = '1.0.0'
 defaultTasks 'run'
 repositories {
     maven { url 'https://raw.githubusercontent.com/jacamo-lang/mvn-repo/master' }
@@ -9,6 +9,7 @@ repositories {
 }
 dependencies {
     implementation 'org.jacamo:jacamo:1.3.0'
+    implementation 'org.glassfish.jersey.containers:jersey-container-grizzly2-http:2.29.1'
     implementation files('lib/search.jar')
 }
 java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }

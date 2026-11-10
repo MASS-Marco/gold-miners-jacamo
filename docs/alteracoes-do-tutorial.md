@@ -2,6 +2,8 @@
 
 Registro de 09/10/2026. A origem e os hashes dos arquivos recebidos estão em `origem-do-tutorial.json`. O ZIP integral permanece no acervo acadêmico.
 
+A versão competitiva de 10/11/2026 acrescenta componentes próprios em `mining.contest`, `contest-miner.asl`, `jia.contest_route` e `src/org`. A base do tutorial continua preservada. As limitações abaixo descrevem essa base de outubro; o estado da competição, as adaptações do MAPC e as evidências atuais estão no [README](../README.md) e no [protocolo final](../experimentos/protocolo-final.json).
+
 ## Alterações realizadas
 
 1. Corrigido `dummy.as l` para `dummy.asl` no arquivo inicial `.jcm`.

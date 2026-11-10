@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<organisational-specification id="gold_miners" os-version="1.1" xmlns="http://moise.sourceforge.net/os">
+  <structural-specification>
+    <role-definitions><role id="miner"/><role id="coordinator"/></role-definitions>
+    <group-specification id="team">
+      <roles><role id="miner" min="4" max="4"/><role id="coordinator" min="1" max="1"/></roles>
+      <links><link from="miner" to="miner" type="communication" scope="intra-group" bi-dir="true"/></links>
+      <formation-constraints><compatibility from="miner" to="coordinator" bi-dir="true"/></formation-constraints>
+    </group-specification>
+  </structural-specification>
+  <functional-specification>
+    <scheme id="delivery">
+      <goal id="delivered" ds="Minério confirmado no depósito pelo ambiente"/>
+      <mission id="haul" min="1" max="1"><goal id="delivered"/></mission>
+    </scheme>
+  </functional-specification>
+  <normative-specification>
+    <norm id="may_deliver" type="permission" role="miner" mission="haul"/>
+  </normative-specification>
+</organisational-specification>

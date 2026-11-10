@@ -1,0 +1,7 @@
+id,map,seed,rounds,goal,left,right,failure,omission,rich,multiple_depots,series
+principal-aberto-1-S0S1-0,aberto,1,180,12,0,1,0.05,0.03,false,false,principal
+principal-aberto-1-S0S1-1,aberto,1,180,12,1,0,0.05,0.03,false,false,principal
+principal-gargalos-1-S0S1-0,gargalos,1,180,12,0,1,0.05,0.03,false,false,principal
+principal-gargalos-1-S0S1-1,gargalos,1,180,12,1,0,0.05,0.03,false,false,principal
+principal-disputa-1-S0S1-0,disputa,1,180,12,0,1,0.05,0.03,false,false,principal
+principal-disputa-1-S0S1-1,disputa,1,180,12,1,0,0.05,0.03,false,false,principal

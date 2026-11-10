@@ -1,80 +1,92 @@
-# Laboratório Gold Miners
+# Gold Miners: coordenação, organização e normas
 
-Projeto individual de **Marco Aurélio Santos de Souza**, na disciplina de Sistemas Multiagentes com o Prof. Jomi F. Hübner, UFSC, 2026.2.
+Projeto de **Marco Aurélio Santos de Souza, Gustavo Cézar Gurgel Threiss e Vilson Moro**, na disciplina de Sistemas Multiagentes, Prof. Jomi F. Hübner, UFSC, 2026.2.
 
-Preparação inicial em 09/10/2026. O laboratório parte do tutorial oficial JaCaMo e está pronto para estudo e desenvolvimento. A disputa entre duas equipes e as estratégias comparativas ainda não foram implementadas.
+O laboratório reúne uma competição entre duas equipes de quatro agentes Jason em um ambiente CArtAgO. Comparamos coleta independente (S0), compartilhamento de descobertas e reservas (S1) e a mesma política com organização Moise e normas NPL (S2). O tutorial oficial permanece preservado para estudo.
 
-[![Abrir no GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/MASS-Marco/gold-miners-jacamo?quickstart=1)
+## Resultados observados
 
-[Código e instruções no GitHub](https://github.com/MASS-Marco/gold-miners-jacamo). O Dev Container segue a configuração dos trabalhos anteriores e oferece Java 21 e Python. A execução desta preparação foi validada localmente em Windows; o contêiner ainda não foi executado. No terminal Linux, usar `python3 scripts/laboratorio.py validar`. Abrir o Codespaces depende de uma conta GitHub e da disponibilidade de uso da conta.
+A versão de 10/11/2026 executou 120 partidas principais, 36 partidas exploratórias e seis repetições. Na comparação principal, S0 entregou em média **22,57 itens**, e S1, **19,37**. S1 eliminou a sobreposição de alvos, mas entregou menos. A eficácia foi de 100% para ambas diante da meta prévia de 12 itens. S1 e S2 mantiveram a mesma política; as normas registram o desfecho dos compromissos, sem alterar a navegação.
 
-## Começar
+O experimento da ponte acompanha descoberta, transporte HTTP, recebimento, decisão e depósito em cinco casos controlados. O mundo e os agentes são reais dentro do processo JaCaMo local; não há conexão entre plataformas AOP diferentes.
 
-Para acompanhar com explicações e pequenos exercícios, abra o [guia do laboratório](guia/Guia-do-Laboratorio.md). Há versões em [HTML](guia/Guia-do-Laboratorio.html) e [PDF](guia/Guia-do-Laboratorio.pdf), além do [código explicado linha por linha](guia/Codigo-Comentado.html) e seu [PDF de consulta](guia/Codigo-Comentado.pdf). Para visualizar HTML baixado do GitHub, use o arquivo local no navegador; o GitHub apresenta seu código-fonte. O PDF abre no próprio repositório.
+- [Protocolo final](experimentos/protocolo-final.json): parâmetros fixados antes da campanha.
+- [Campanhas, eventos e resultados](experimentos/evidencias/final-2026-11-10/).
+- [Análise e auditoria](experimentos/evidencias/final-2026-11-10/analise/analysis.json).
+- [Figura dos resultados em PNG](experimentos/evidencias/final-2026-11-10/figuras/diferencas-pareadas.png) e [versão vetorial em SVG](experimentos/evidencias/final-2026-11-10/figuras/diferencas-pareadas.svg).
+- [Guia do tutorial original](guia/Guia-do-Laboratorio.md): introdução preservada, anterior à versão competitiva.
+- [Créditos](NOTICE.md): origem do tutorial, bibliotecas e componentes da equipe.
 
-No terminal desta pasta, em Windows:
+## Executar
 
-```powershell
-.\laboratorio.cmd diagnosticar
-.\laboratorio.cmd validar
-.\laboratorio.cmd executar --modo coletar --cenario 3 --segundos 15
-```
+São necessários **Java 21** e **Python 3.10 ou superior**. O Gradle Wrapper obtém as dependências na primeira compilação, que requer internet. Configure `JAVA_HOME` para um JDK 21. No acervo acadêmico original, o lançador reconhece o JDK isolado do laboratório JaCaMo. Nenhuma configuração global é alterada.
 
-O lançador utiliza o Python local de `C:\MestradoUFSC\.venv-documentos`, quando disponível, e o JDK 21 isolado do laboratório JaCaMo. Também pode ser chamado por `python -X utf8 scripts/laboratorio.py validar`. Em outra máquina, preparar Python 3.10 ou superior e Java 21; as dependências Java são obtidas pelo Gradle Wrapper na primeira compilação. A execução foi conferida em Windows, com Python 3.14, Java 21, JaCaMo 1.3.0 e Gradle 8.10.
-
-`validar` verifica dez condições do modelo e uma sequência completa de percepção, movimento, coleta e depósito, com conferência do estado final. O observador de teste acessa o estado do mundo somente para verificar o resultado; ele não decide a estratégia dos mineradores.
-
-`executar` recompila e inicia uma sessão por tempo limitado. O limite encerra o processo iniciado pelo comando; não significa que todo o ouro foi coletado. Para visualizar o mundo, acrescentar `--interface`. A interface foi preservada, mas a verificação desta preparação foi feita sem janela. Para a introdução, usar `--modo explorar --cenario 1`.
-
-## O que está pronto
-
-- Tutorial de exploração e solução oficial inicial de coleta, com créditos e origem preservados.
-- Compilação, lançador e perfil Java local; registros por sessão.
-- Dez verificações do modelo e uma integração Jason–CArtAgO, aprovadas.
-- Sessão de 15 segundos com quatro mineradores, sem erro de execução detectado.
-- Controle de versão Git, documentação de diferenças, plano de evolução e protocolo de experimentos ainda planejado.
-- Modelo BPMN de análise e contrato proposto de missões, associados ao adendo acadêmico.
-- Guia em HTML/PDF, código explicado por linha e exercícios para outros interessados.
-- Módulo de eficiência, eficácia e efetividade simulada, com exemplos identificados como didáticos e verificações dos cálculos.
-
-Para estudar os indicadores:
+Na raiz deste laboratório, execute:
 
 ```text
-python scripts/indicadores.py experimentos/exemplo-indicadores.json
+python scripts/competicao.py validar resultados/testes
+python scripts/competicao.py gerar resultados/piloto.csv --piloto
+python scripts/competicao.py executar resultados/piloto.csv resultados/piloto
+```
+
+Use `python3` se esse for o nome do Python no sistema. A validação cobre 32 condições, incluindo conservação, capacidade, depósito, percepção local, circulação e estados Moise/NPL. O piloto executa duas partidas curtas. Para preservar os registros, cada execução de campanha requer uma pasta de saída vazia.
+
+Para repetir os experimentos do relatório:
+
+```text
+python scripts/competicao.py executar experimentos/evidencias/final-2026-11-10/principal.csv resultados/principal
+python scripts/competicao.py executar experimentos/evidencias/final-2026-11-10/extensao.csv resultados/extensao
+python scripts/competicao.py executar experimentos/evidencias/final-2026-11-10/replicacao.csv resultados/replicacao
+python scripts/analisar_competicao.py resultados resultados/analise
+```
+
+Os três diretórios precisam conter suas campanhas completas antes da análise. O analisador recalcula o placar a partir dos eventos, confere os orçamentos, procura depósitos e reservas duplicados, verifica os estados normativos e compara as sequências de ações repetidas. Os tempos de execução variam entre computadores; os eventos da simulação são a referência de reprodução.
+
+Para testar a ponte:
+
+```text
+python scripts/ponte_gold_miners.py resultados/ponte
+```
+
+O comando inicia e encerra seus próprios processos JaCaMo. A API de teste usa `127.0.0.1:18871`; outra porta pode ser escolhida com `--port`. São avaliados mensagem válida, ausência de mensagem, correlação repetida, partida incorreta e informação vencida. O experimento usa um mundo controlado com orçamento de dez ações e não compõe o placar da campanha.
+
+A execução foi conferida em Windows, Java 21, Python 3.14, Gradle 8.10 e JaCaMo 1.3.0. O contêiner e outros sistemas operacionais não foram executados nesta avaliação.
+
+## Ler o código
+
+| Componente | Responsabilidade |
+|---|---|
+| `src/agt/contest-miner.asl` | Prioridades BDI: entregar, liberar depósito, coletar ou explorar |
+| `src/agt/jia/contest_route.java` | Memória privada, escolha de alvo e busca de caminho, sem acesso ao mapa real |
+| `src/env/mining/contest/ContestModel.java` | Regras, visibilidade, aleatoriedade indexada e conservação |
+| `src/env/mining/contest/ContestWorld.java` | Operações CArtAgO, quadros separados por equipe, reservas e registros |
+| `src/env/mining/contest/TeamInstitution.java` | Entidades Moise e interpretação NPL em passos da simulação |
+| `src/org/gold-miners.xml` e `delivery.npl` | Papéis, missões e obrigação de entrega |
+| `src/agt/bridge-*.asl` e `BridgeArena.java` | Caso funcional da ponte, com confirmação do efeito |
+| `src/test/java/mining/contest/ContestChecks.java` | Verificações de regras e estados institucionais |
+| `scripts/competicao.py` | Compilação, geração de campanhas e execução controlada |
+| `scripts/analisar_competicao.py` | Auditoria e análise descritiva a partir dos eventos |
+
+O artefato controla uma ação por agente em cada rodada. A ordem é embaralhada por semente, com oito turnos sequenciais. S1 e S2 veem observações compartilhadas somente por sua equipe. Os custos de movimentação incluem falhas e espera; as operações de coordenação são contadas à parte.
+
+O Moise é integrado pela API de entidades organizacionais. A versão não usa os artefatos ORA4MAS GroupBoard/SchemeBoard. Em NPL, entrega confirmada, vencimento e perda de validade têm desfechos distintos. Uma entrega tardia pontua no ambiente, mas não apaga uma obrigação descumprida.
+
+## Escopo e limites
+
+Esta é uma adaptação local inspirada no MAPC 2006, sem o protocolo TCP/XML do servidor histórico. A campanha usa três famílias de mapas, 180 rodadas, falha de ação de 5% e omissão de célula vizinha de 3%. As extensões de três depósitos e valores de minério 1 e 3 são aplicadas juntas, em uma campanha separada. Não há alegação de superioridade geral ou teste de significância.
+
+O quadro devolve o conhecimento acumulado da equipe em cada percepção. Seus bytes são tamanho de dados serializados, não tráfego de rede medido. Compartilhamento e reserva foram comparados em conjunto. O cenário da ponte é um teste funcional, com um coletor que espera informação no controle sem mensagem; ele não mede vantagem competitiva nem atraso real de rede.
+
+O desenho não inclui leilões, LLMs, conversão executável BPMN-Moise ou comunicação entre linguagens AOP diferentes. O BPMN e o plano anterior estão preservados como material de estudo e propostas de continuidade.
+
+## Tutorial preservado
+
+```text
+python scripts/laboratorio.py validar
+python scripts/laboratorio.py executar --modo coletar --cenario 3 --segundos 15
 python scripts/verificar_indicadores.py
 ```
 
-O módulo calcula indicadores sobre registros de entrada; a instrumentação automática do simulador ainda será desenvolvida. Ele distingue números ilustrativos de registros observados e rejeita pares que divergem nos parâmetros de comparação conferidos. Os critérios e as limitações estão no guia.
+Esses comandos são da base inicial e não executam a competição. Os arquivos numéricos de exemplo anteriores continuam identificados como ilustrativos. Consulte o [registro da preparação](docs/README-antes-da-competicao.md) e a [origem dos arquivos](docs/origem-do-tutorial.json).
 
-As evidências selecionadas estão em [experimentos/evidencias](experimentos/evidencias). O encerramento intencional da sessão por tempo pode produzir código 1 no processo Java em Windows; o comando de estudo distingue esse encerramento de um erro encontrado nos registros.
-
-## Organização
-
-| Caminho | Conteúdo |
-|---|---|
-| `src/agt` | Agentes AgentSpeak e ações internas Java |
-| `src/env/mining` | Artefato, modelo e visualização do ambiente |
-| `src/test` | Verificações de regras e agente de integração |
-| `configuracoes/verificacao.jcm` | Cenário controlado de verificação |
-| `scripts/laboratorio.py` | Compilação e execução controlada |
-| `docs` | Origem, alterações, evolução e modelos propostos |
-| `experimentos/protocolo.json` | Planejamento da campanha; sem resultados comparativos |
-| `experimentos/execucoes` | Registros locais de cada execução; fora do Git |
-
-## Limites que orientam a próxima etapa
-
-O tutorial possui quatro mineradores de um mesmo conjunto, placar global e execução assíncrona. Ainda não representa as duas equipes do MAPC 2006. A ação `jia.get_direction` consulta o mapa global; esse acesso deve ser substituído antes de comparar estratégias sob percepção local. O agente de coleta usa depósito em 0,0, por isso o lançador aceita cenários 1 a 3 nesse modo.
-
-Outras diferenças estão em [alterações e limitações](docs/alteracoes-do-tutorial.md) e no [plano de evolução](docs/plano-de-evolucao.md). O BPMN tem estrutura validada pelos esquemas da OMG e é não executável. Moise/ORA4MAS, eventos de missão e recuperação ainda não estão integrados ao programa.
-
-## Materiais acadêmicos
-
-O enunciado, a proposta em HTML/PDF, cinco cadernos e o adendo permanecem no acervo acadêmico pessoal. Os modelos técnicos propostos no adendo estão em `docs/modelos` para apoiar o desenvolvimento.
-
-Prazos do PDF recebido: proposta **05/11/2026**; apresentação **04/12/2026**; relatório final **11/12/2026**. Laboratório inicial para estudo, com execução individual confirmada; a entrega acadêmica ainda será preparada.
-
-## Fontes e autoria
-
-[Tutorial JaCaMo](https://jacamo-lang.github.io/jacamo/tutorials/gold-miners/readme.html) · [Cenário MAPC 2006](https://multiagentcontest.org/2006/) · [Créditos e componentes](NOTICE.md) · [Manifesto de origem](docs/origem-do-tutorial.json).
-
-O código do tutorial não é apresentado como criação original do estudante. A preparação local acrescenta infraestrutura de execução, verificações, correções delimitadas e um plano de investigação. O Git registra essa base para permitir comparar as próximas alterações.
+As dependências mantêm suas licenças. O `search.jar` do tutorial é obtido pelo lançador com conferência de integridade e não é redistribuído no pacote de fontes. O relatório acadêmico e o enunciado permanecem no acervo da disciplina; este diretório contém o laboratório e suas evidências.

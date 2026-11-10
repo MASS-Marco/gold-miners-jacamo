@@ -1,0 +1,1729 @@
+{
+  "principal": {
+    "S0-S1": {
+      "comparison": "S0-S1",
+      "matches": 60,
+      "strategies": {
+        "S0": {
+          "value": {
+            "n": 60,
+            "mean": 22.566666666666666,
+            "sd": 1.8353096692168611,
+            "median": 23.0,
+            "min": 18,
+            "max": 26
+          },
+          "items": {
+            "n": 60,
+            "mean": 22.566666666666666,
+            "sd": 1.8353096692168611,
+            "median": 23.0,
+            "min": 18,
+            "max": 26
+          },
+          "failures": {
+            "n": 60,
+            "mean": 40.28333333333333,
+            "sd": 6.989317918921088,
+            "median": 40.0,
+            "min": 25,
+            "max": 54
+          },
+          "waits": {
+            "n": 60,
+            "mean": 1.5166666666666666,
+            "sd": 1.817911510466614,
+            "median": 1.0,
+            "min": 0,
+            "max": 8
+          },
+          "board_calls": {
+            "n": 60,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "published_cells": {
+            "n": 60,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "packet_bytes": {
+            "n": 60,
+            "mean": 174779.38333333333,
+            "sd": 1145.8412066704334,
+            "median": 174709.5,
+            "min": 171405,
+            "max": 177319
+          },
+          "target_overlaps": {
+            "n": 60,
+            "mean": 17.683333333333334,
+            "sd": 13.21849201208089,
+            "median": 13.5,
+            "min": 3,
+            "max": 54
+          },
+          "reservations": {
+            "n": 60,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "expired": {
+            "n": 60,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "cancelled": {
+            "n": 60,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "efficiency": {
+            "n": 60,
+            "mean": 0.03134259259259259,
+            "sd": 0.0025490412072456405,
+            "median": 0.03194444444444444,
+            "min": 0.025,
+            "max": 0.03611111111111111
+          },
+          "efficacy": {
+            "n": 60,
+            "mean": 1,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1,
+            "max": 1
+          },
+          "goal_met": 60,
+          "n": 60
+        },
+        "S1": {
+          "value": {
+            "n": 60,
+            "mean": 19.366666666666667,
+            "sd": 1.5290039592311828,
+            "median": 19.0,
+            "min": 16,
+            "max": 22
+          },
+          "items": {
+            "n": 60,
+            "mean": 19.366666666666667,
+            "sd": 1.5290039592311828,
+            "median": 19.0,
+            "min": 16,
+            "max": 22
+          },
+          "failures": {
+            "n": 60,
+            "mean": 39.333333333333336,
+            "sd": 6.902877480741223,
+            "median": 39.0,
+            "min": 24,
+            "max": 54
+          },
+          "waits": {
+            "n": 60,
+            "mean": 0.9833333333333333,
+            "sd": 1.4319793894296846,
+            "median": 0.0,
+            "min": 0,
+            "max": 8
+          },
+          "board_calls": {
+            "n": 60,
+            "mean": 878.5,
+            "sd": 31.44621450635451,
+            "median": 874.5,
+            "min": 816,
+            "max": 964
+          },
+          "published_cells": {
+            "n": 60,
+            "mean": 6130.766666666666,
+            "sd": 45.38848008353866,
+            "median": 6129.0,
+            "min": 6052,
+            "max": 6270
+          },
+          "packet_bytes": {
+            "n": 60,
+            "mean": 2616799.8666666667,
+            "sd": 130395.85067843,
+            "median": 2605684.5,
+            "min": 2284462,
+            "max": 2984311
+          },
+          "target_overlaps": {
+            "n": 60,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "reservations": {
+            "n": 60,
+            "mean": 28.25,
+            "sd": 3.2397164554732885,
+            "median": 28.0,
+            "min": 22,
+            "max": 36
+          },
+          "expired": {
+            "n": 60,
+            "mean": 1.3333333333333333,
+            "sd": 1.0028208800748637,
+            "median": 1.0,
+            "min": 0,
+            "max": 4
+          },
+          "cancelled": {
+            "n": 60,
+            "mean": 8.483333333333333,
+            "sd": 3.1271997907190783,
+            "median": 9.0,
+            "min": 2,
+            "max": 15
+          },
+          "efficiency": {
+            "n": 60,
+            "mean": 0.026898148148148147,
+            "sd": 0.0021236166100433093,
+            "median": 0.02638888888888889,
+            "min": 0.022222222222222223,
+            "max": 0.030555555555555555
+          },
+          "efficacy": {
+            "n": 60,
+            "mean": 1,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1,
+            "max": 1
+          },
+          "goal_met": 60,
+          "n": 60
+        }
+      },
+      "paired_delta": {
+        "n": 30,
+        "mean": -3.2,
+        "sd": 2.187740134602765,
+        "median": -3.25,
+        "min": -8,
+        "max": 0.5
+      },
+      "pairs": [
+        {
+          "map": "aberto",
+          "seed": 1,
+          "delta": -0.5
+        },
+        {
+          "map": "aberto",
+          "seed": 2,
+          "delta": -8
+        },
+        {
+          "map": "aberto",
+          "seed": 3,
+          "delta": -4
+        },
+        {
+          "map": "aberto",
+          "seed": 4,
+          "delta": -5
+        },
+        {
+          "map": "aberto",
+          "seed": 5,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 6,
+          "delta": -4
+        },
+        {
+          "map": "aberto",
+          "seed": 7,
+          "delta": -5.5
+        },
+        {
+          "map": "aberto",
+          "seed": 8,
+          "delta": -0.5
+        },
+        {
+          "map": "aberto",
+          "seed": 9,
+          "delta": 0.5
+        },
+        {
+          "map": "aberto",
+          "seed": 10,
+          "delta": -3.5
+        },
+        {
+          "map": "disputa",
+          "seed": 1,
+          "delta": -2.5
+        },
+        {
+          "map": "disputa",
+          "seed": 2,
+          "delta": -7
+        },
+        {
+          "map": "disputa",
+          "seed": 3,
+          "delta": -5
+        },
+        {
+          "map": "disputa",
+          "seed": 4,
+          "delta": -5.5
+        },
+        {
+          "map": "disputa",
+          "seed": 5,
+          "delta": -2
+        },
+        {
+          "map": "disputa",
+          "seed": 6,
+          "delta": -3
+        },
+        {
+          "map": "disputa",
+          "seed": 7,
+          "delta": -2.5
+        },
+        {
+          "map": "disputa",
+          "seed": 8,
+          "delta": -0.5
+        },
+        {
+          "map": "disputa",
+          "seed": 9,
+          "delta": -3
+        },
+        {
+          "map": "disputa",
+          "seed": 10,
+          "delta": -2.5
+        },
+        {
+          "map": "gargalos",
+          "seed": 1,
+          "delta": -3.5
+        },
+        {
+          "map": "gargalos",
+          "seed": 2,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 3,
+          "delta": -5
+        },
+        {
+          "map": "gargalos",
+          "seed": 4,
+          "delta": -5
+        },
+        {
+          "map": "gargalos",
+          "seed": 5,
+          "delta": -5
+        },
+        {
+          "map": "gargalos",
+          "seed": 6,
+          "delta": -3
+        },
+        {
+          "map": "gargalos",
+          "seed": 7,
+          "delta": -2
+        },
+        {
+          "map": "gargalos",
+          "seed": 8,
+          "delta": -4.5
+        },
+        {
+          "map": "gargalos",
+          "seed": 9,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 10,
+          "delta": -4
+        }
+      ],
+      "by_map": [
+        {
+          "map": "aberto",
+          "paired_delta": {
+            "n": 10,
+            "mean": -3.05,
+            "sd": 2.8131635019829346,
+            "median": -3.75,
+            "min": -8,
+            "max": 0.5
+          },
+          "S0": 22.65,
+          "S1": 19.6
+        },
+        {
+          "map": "gargalos",
+          "paired_delta": {
+            "n": 10,
+            "mean": -3.2,
+            "sd": 1.946506842754191,
+            "median": -3.75,
+            "min": -5,
+            "max": 0
+          },
+          "S0": 22.15,
+          "S1": 18.95
+        },
+        {
+          "map": "disputa",
+          "paired_delta": {
+            "n": 10,
+            "mean": -3.35,
+            "sd": 1.9155794017592809,
+            "median": -2.75,
+            "min": -7,
+            "max": -0.5
+          },
+          "S0": 22.9,
+          "S1": 19.55
+        }
+      ],
+      "wins": {
+        "S0": 26,
+        "S1": 1,
+        "ties": 3
+      }
+    },
+    "S1-S2": {
+      "comparison": "S1-S2",
+      "matches": 60,
+      "strategies": {
+        "S1": {
+          "value": {
+            "n": 60,
+            "mean": 20.85,
+            "sd": 1.7254328859934822,
+            "median": 21.0,
+            "min": 17,
+            "max": 25
+          },
+          "items": {
+            "n": 60,
+            "mean": 20.85,
+            "sd": 1.7254328859934822,
+            "median": 21.0,
+            "min": 17,
+            "max": 25
+          },
+          "failures": {
+            "n": 60,
+            "mean": 38.86666666666667,
+            "sd": 7.202792929739169,
+            "median": 39.0,
+            "min": 23,
+            "max": 53
+          },
+          "waits": {
+            "n": 60,
+            "mean": 1.15,
+            "sd": 1.7155816328531415,
+            "median": 0.0,
+            "min": 0,
+            "max": 6
+          },
+          "board_calls": {
+            "n": 60,
+            "mean": 886.9166666666666,
+            "sd": 30.798575614580063,
+            "median": 887.0,
+            "min": 832,
+            "max": 965
+          },
+          "published_cells": {
+            "n": 60,
+            "mean": 6160.6,
+            "sd": 47.24698896333707,
+            "median": 6157.0,
+            "min": 6053,
+            "max": 6269
+          },
+          "packet_bytes": {
+            "n": 60,
+            "mean": 2592849.8666666667,
+            "sd": 120291.7913220742,
+            "median": 2618567.5,
+            "min": 2282063,
+            "max": 2825757
+          },
+          "target_overlaps": {
+            "n": 60,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "reservations": {
+            "n": 60,
+            "mean": 30.95,
+            "sd": 3.316241491073689,
+            "median": 31.0,
+            "min": 26,
+            "max": 40
+          },
+          "expired": {
+            "n": 60,
+            "mean": 1.1,
+            "sd": 0.8576673133208371,
+            "median": 1.0,
+            "min": 0,
+            "max": 3
+          },
+          "cancelled": {
+            "n": 60,
+            "mean": 9.616666666666667,
+            "sd": 3.0647900177838197,
+            "median": 10.0,
+            "min": 4,
+            "max": 17
+          },
+          "efficiency": {
+            "n": 60,
+            "mean": 0.028958333333333332,
+            "sd": 0.002396434563879836,
+            "median": 0.029166666666666667,
+            "min": 0.02361111111111111,
+            "max": 0.034722222222222224
+          },
+          "efficacy": {
+            "n": 60,
+            "mean": 1,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1,
+            "max": 1
+          },
+          "goal_met": 60,
+          "n": 60
+        },
+        "S2": {
+          "value": {
+            "n": 60,
+            "mean": 20.85,
+            "sd": 1.7254328859934822,
+            "median": 21.0,
+            "min": 17,
+            "max": 25
+          },
+          "items": {
+            "n": 60,
+            "mean": 20.85,
+            "sd": 1.7254328859934822,
+            "median": 21.0,
+            "min": 17,
+            "max": 25
+          },
+          "failures": {
+            "n": 60,
+            "mean": 38.86666666666667,
+            "sd": 7.202792929739169,
+            "median": 39.0,
+            "min": 23,
+            "max": 53
+          },
+          "waits": {
+            "n": 60,
+            "mean": 1.15,
+            "sd": 1.7155816328531415,
+            "median": 0.0,
+            "min": 0,
+            "max": 6
+          },
+          "board_calls": {
+            "n": 60,
+            "mean": 886.9166666666666,
+            "sd": 30.798575614580063,
+            "median": 887.0,
+            "min": 832,
+            "max": 965
+          },
+          "published_cells": {
+            "n": 60,
+            "mean": 6160.6,
+            "sd": 47.24698896333707,
+            "median": 6157.0,
+            "min": 6053,
+            "max": 6269
+          },
+          "packet_bytes": {
+            "n": 60,
+            "mean": 2592849.8666666667,
+            "sd": 120291.7913220742,
+            "median": 2618567.5,
+            "min": 2282063,
+            "max": 2825757
+          },
+          "target_overlaps": {
+            "n": 60,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "reservations": {
+            "n": 60,
+            "mean": 30.95,
+            "sd": 3.316241491073689,
+            "median": 31.0,
+            "min": 26,
+            "max": 40
+          },
+          "expired": {
+            "n": 60,
+            "mean": 1.1,
+            "sd": 0.8576673133208371,
+            "median": 1.0,
+            "min": 0,
+            "max": 3
+          },
+          "cancelled": {
+            "n": 60,
+            "mean": 9.616666666666667,
+            "sd": 3.0647900177838197,
+            "median": 10.0,
+            "min": 4,
+            "max": 17
+          },
+          "efficiency": {
+            "n": 60,
+            "mean": 0.028958333333333332,
+            "sd": 0.002396434563879836,
+            "median": 0.029166666666666667,
+            "min": 0.02361111111111111,
+            "max": 0.034722222222222224
+          },
+          "efficacy": {
+            "n": 60,
+            "mean": 1,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1,
+            "max": 1
+          },
+          "goal_met": 60,
+          "n": 60
+        }
+      },
+      "paired_delta": {
+        "n": 30,
+        "mean": 0,
+        "sd": 0.0,
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "pairs": [
+        {
+          "map": "aberto",
+          "seed": 1,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 2,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 3,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 4,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 5,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 6,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 7,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 8,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 9,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 10,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 1,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 2,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 3,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 4,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 5,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 6,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 7,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 8,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 9,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 10,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 1,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 2,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 3,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 4,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 5,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 6,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 7,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 8,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 9,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 10,
+          "delta": 0
+        }
+      ],
+      "by_map": [
+        {
+          "map": "aberto",
+          "paired_delta": {
+            "n": 10,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "S1": 20.9,
+          "S2": 20.9
+        },
+        {
+          "map": "gargalos",
+          "paired_delta": {
+            "n": 10,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "S1": 20.6,
+          "S2": 20.6
+        },
+        {
+          "map": "disputa",
+          "paired_delta": {
+            "n": 10,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "S1": 21.05,
+          "S2": 21.05
+        }
+      ],
+      "wins": {
+        "S1": 0,
+        "S2": 0,
+        "ties": 30
+      }
+    }
+  },
+  "extensao": {
+    "S0-S1": {
+      "comparison": "S0-S1",
+      "matches": 18,
+      "strategies": {
+        "S0": {
+          "value": {
+            "n": 18,
+            "mean": 31.666666666666668,
+            "sd": 4.242640687119285,
+            "median": 30.5,
+            "min": 25,
+            "max": 40
+          },
+          "items": {
+            "n": 18,
+            "mean": 19.77777777777778,
+            "sd": 1.5924659219017219,
+            "median": 20.0,
+            "min": 15,
+            "max": 22
+          },
+          "failures": {
+            "n": 18,
+            "mean": 42.388888888888886,
+            "sd": 5.192062821256045,
+            "median": 42.5,
+            "min": 34,
+            "max": 51
+          },
+          "waits": {
+            "n": 18,
+            "mean": 0.1111111111111111,
+            "sd": 0.3233808333817773,
+            "median": 0.0,
+            "min": 0,
+            "max": 1
+          },
+          "board_calls": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "published_cells": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "packet_bytes": {
+            "n": 18,
+            "mean": 183809.88888888888,
+            "sd": 1674.909019087969,
+            "median": 183348.5,
+            "min": 180827,
+            "max": 187229
+          },
+          "target_overlaps": {
+            "n": 18,
+            "mean": 12.38888888888889,
+            "sd": 5.902530752232109,
+            "median": 12.0,
+            "min": 0,
+            "max": 23
+          },
+          "reservations": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "expired": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "cancelled": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "efficiency": {
+            "n": 18,
+            "mean": 0.04398148148148148,
+            "sd": 0.005892556509887896,
+            "median": 0.04236111111111111,
+            "min": 0.034722222222222224,
+            "max": 0.05555555555555555
+          },
+          "efficacy": {
+            "n": 18,
+            "mean": 1,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1,
+            "max": 1
+          },
+          "goal_met": 18,
+          "n": 18
+        },
+        "S1": {
+          "value": {
+            "n": 18,
+            "mean": 36.77777777777778,
+            "sd": 4.152328270423652,
+            "median": 37.0,
+            "min": 30,
+            "max": 44
+          },
+          "items": {
+            "n": 18,
+            "mean": 21.666666666666668,
+            "sd": 1.5718104959867514,
+            "median": 21.5,
+            "min": 19,
+            "max": 25
+          },
+          "failures": {
+            "n": 18,
+            "mean": 41.388888888888886,
+            "sd": 4.983961203806241,
+            "median": 41.0,
+            "min": 35,
+            "max": 51
+          },
+          "waits": {
+            "n": 18,
+            "mean": 0.05555555555555555,
+            "sd": 0.23570226039551584,
+            "median": 0.0,
+            "min": 0,
+            "max": 1
+          },
+          "board_calls": {
+            "n": 18,
+            "mean": 858.1111111111111,
+            "sd": 32.39079188122468,
+            "median": 864.0,
+            "min": 789,
+            "max": 920
+          },
+          "published_cells": {
+            "n": 18,
+            "mean": 5922.166666666667,
+            "sd": 52.519184169999754,
+            "median": 5928.0,
+            "min": 5822,
+            "max": 6010
+          },
+          "packet_bytes": {
+            "n": 18,
+            "mean": 2668395.4444444445,
+            "sd": 83964.56735833993,
+            "median": 2675628.5,
+            "min": 2446812,
+            "max": 2797649
+          },
+          "target_overlaps": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "reservations": {
+            "n": 18,
+            "mean": 26,
+            "sd": 4.40587842613506,
+            "median": 25.5,
+            "min": 19,
+            "max": 35
+          },
+          "expired": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "cancelled": {
+            "n": 18,
+            "mean": 4.333333333333333,
+            "sd": 3.940737464575112,
+            "median": 3.0,
+            "min": 0,
+            "max": 12
+          },
+          "efficiency": {
+            "n": 18,
+            "mean": 0.05108024691358025,
+            "sd": 0.005767122597810628,
+            "median": 0.05138888888888889,
+            "min": 0.041666666666666664,
+            "max": 0.06111111111111111
+          },
+          "efficacy": {
+            "n": 18,
+            "mean": 1,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1,
+            "max": 1
+          },
+          "goal_met": 18,
+          "n": 18
+        }
+      },
+      "paired_delta": {
+        "n": 9,
+        "mean": 5.111111111111111,
+        "sd": 3.655285366576885,
+        "median": 4,
+        "min": -0.5,
+        "max": 10.5
+      },
+      "pairs": [
+        {
+          "map": "aberto",
+          "seed": 1,
+          "delta": 7.5
+        },
+        {
+          "map": "aberto",
+          "seed": 2,
+          "delta": -0.5
+        },
+        {
+          "map": "aberto",
+          "seed": 3,
+          "delta": 4
+        },
+        {
+          "map": "disputa",
+          "seed": 1,
+          "delta": 10.5
+        },
+        {
+          "map": "disputa",
+          "seed": 2,
+          "delta": 3.5
+        },
+        {
+          "map": "disputa",
+          "seed": 3,
+          "delta": 9.5
+        },
+        {
+          "map": "gargalos",
+          "seed": 1,
+          "delta": 1.5
+        },
+        {
+          "map": "gargalos",
+          "seed": 2,
+          "delta": 3.5
+        },
+        {
+          "map": "gargalos",
+          "seed": 3,
+          "delta": 6.5
+        }
+      ],
+      "by_map": [
+        {
+          "map": "aberto",
+          "paired_delta": {
+            "n": 3,
+            "mean": 3.6666666666666665,
+            "sd": 4.010403138505321,
+            "median": 4,
+            "min": -0.5,
+            "max": 7.5
+          },
+          "S0": 32.5,
+          "S1": 36.166666666666664
+        },
+        {
+          "map": "gargalos",
+          "paired_delta": {
+            "n": 3,
+            "mean": 3.8333333333333335,
+            "sd": 2.516611478423583,
+            "median": 3.5,
+            "min": 1.5,
+            "max": 6.5
+          },
+          "S0": 31.5,
+          "S1": 35.333333333333336
+        },
+        {
+          "map": "disputa",
+          "paired_delta": {
+            "n": 3,
+            "mean": 7.833333333333333,
+            "sd": 3.7859388972001824,
+            "median": 9.5,
+            "min": 3.5,
+            "max": 10.5
+          },
+          "S0": 31,
+          "S1": 38.833333333333336
+        }
+      ],
+      "wins": {
+        "S0": 1,
+        "S1": 8,
+        "ties": 0
+      }
+    },
+    "S1-S2": {
+      "comparison": "S1-S2",
+      "matches": 18,
+      "strategies": {
+        "S1": {
+          "value": {
+            "n": 18,
+            "mean": 34.611111111111114,
+            "sd": 4.742038391301273,
+            "median": 34.0,
+            "min": 26,
+            "max": 42
+          },
+          "items": {
+            "n": 18,
+            "mean": 20.944444444444443,
+            "sd": 2.4367824065213592,
+            "median": 21.5,
+            "min": 16,
+            "max": 24
+          },
+          "failures": {
+            "n": 18,
+            "mean": 41.5,
+            "sd": 5.479909831804341,
+            "median": 41.0,
+            "min": 34,
+            "max": 53
+          },
+          "waits": {
+            "n": 18,
+            "mean": 0.05555555555555555,
+            "sd": 0.23570226039551584,
+            "median": 0.0,
+            "min": 0,
+            "max": 1
+          },
+          "board_calls": {
+            "n": 18,
+            "mean": 863.7222222222222,
+            "sd": 31.75236083034856,
+            "median": 869.0,
+            "min": 804,
+            "max": 919
+          },
+          "published_cells": {
+            "n": 18,
+            "mean": 5908.888888888889,
+            "sd": 59.29575809536948,
+            "median": 5911.0,
+            "min": 5797,
+            "max": 6007
+          },
+          "packet_bytes": {
+            "n": 18,
+            "mean": 2690371.722222222,
+            "sd": 80803.18598174612,
+            "median": 2701044.0,
+            "min": 2532002,
+            "max": 2798210
+          },
+          "target_overlaps": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "reservations": {
+            "n": 18,
+            "mean": 27.77777777777778,
+            "sd": 6.376017155814579,
+            "median": 26.0,
+            "min": 18,
+            "max": 40
+          },
+          "expired": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "cancelled": {
+            "n": 18,
+            "mean": 6.666666666666667,
+            "sd": 5.718905695405475,
+            "median": 4.0,
+            "min": 1,
+            "max": 18
+          },
+          "efficiency": {
+            "n": 18,
+            "mean": 0.04807098765432099,
+            "sd": 0.006586164432362879,
+            "median": 0.04722222222222222,
+            "min": 0.03611111111111111,
+            "max": 0.058333333333333334
+          },
+          "efficacy": {
+            "n": 18,
+            "mean": 1,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1,
+            "max": 1
+          },
+          "goal_met": 18,
+          "n": 18
+        },
+        "S2": {
+          "value": {
+            "n": 18,
+            "mean": 34.611111111111114,
+            "sd": 4.742038391301273,
+            "median": 34.0,
+            "min": 26,
+            "max": 42
+          },
+          "items": {
+            "n": 18,
+            "mean": 20.944444444444443,
+            "sd": 2.4367824065213592,
+            "median": 21.5,
+            "min": 16,
+            "max": 24
+          },
+          "failures": {
+            "n": 18,
+            "mean": 41.5,
+            "sd": 5.479909831804341,
+            "median": 41.0,
+            "min": 34,
+            "max": 53
+          },
+          "waits": {
+            "n": 18,
+            "mean": 0.05555555555555555,
+            "sd": 0.23570226039551584,
+            "median": 0.0,
+            "min": 0,
+            "max": 1
+          },
+          "board_calls": {
+            "n": 18,
+            "mean": 863.7222222222222,
+            "sd": 31.75236083034856,
+            "median": 869.0,
+            "min": 804,
+            "max": 919
+          },
+          "published_cells": {
+            "n": 18,
+            "mean": 5908.888888888889,
+            "sd": 59.29575809536948,
+            "median": 5911.0,
+            "min": 5797,
+            "max": 6007
+          },
+          "packet_bytes": {
+            "n": 18,
+            "mean": 2690371.722222222,
+            "sd": 80803.18598174612,
+            "median": 2701044.0,
+            "min": 2532002,
+            "max": 2798210
+          },
+          "target_overlaps": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "reservations": {
+            "n": 18,
+            "mean": 27.77777777777778,
+            "sd": 6.376017155814579,
+            "median": 26.0,
+            "min": 18,
+            "max": 40
+          },
+          "expired": {
+            "n": 18,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "cancelled": {
+            "n": 18,
+            "mean": 6.666666666666667,
+            "sd": 5.718905695405475,
+            "median": 4.0,
+            "min": 1,
+            "max": 18
+          },
+          "efficiency": {
+            "n": 18,
+            "mean": 0.04807098765432099,
+            "sd": 0.006586164432362879,
+            "median": 0.04722222222222222,
+            "min": 0.03611111111111111,
+            "max": 0.058333333333333334
+          },
+          "efficacy": {
+            "n": 18,
+            "mean": 1,
+            "sd": 0.0,
+            "median": 1.0,
+            "min": 1,
+            "max": 1
+          },
+          "goal_met": 18,
+          "n": 18
+        }
+      },
+      "paired_delta": {
+        "n": 9,
+        "mean": 0,
+        "sd": 0.0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "pairs": [
+        {
+          "map": "aberto",
+          "seed": 1,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 2,
+          "delta": 0
+        },
+        {
+          "map": "aberto",
+          "seed": 3,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 1,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 2,
+          "delta": 0
+        },
+        {
+          "map": "disputa",
+          "seed": 3,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 1,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 2,
+          "delta": 0
+        },
+        {
+          "map": "gargalos",
+          "seed": 3,
+          "delta": 0
+        }
+      ],
+      "by_map": [
+        {
+          "map": "aberto",
+          "paired_delta": {
+            "n": 3,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "S1": 34.666666666666664,
+          "S2": 34.666666666666664
+        },
+        {
+          "map": "gargalos",
+          "paired_delta": {
+            "n": 3,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "S1": 34.333333333333336,
+          "S2": 34.333333333333336
+        },
+        {
+          "map": "disputa",
+          "paired_delta": {
+            "n": 3,
+            "mean": 0,
+            "sd": 0.0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "S1": 34.833333333333336,
+          "S2": 34.833333333333336
+        }
+      ],
+      "wins": {
+        "S1": 0,
+        "S2": 0,
+        "ties": 9
+      }
+    }
+  },
+  "norms": {
+    "active": 29,
+    "fulfilled": 1185,
+    "unfulfilled": 66,
+    "inactive": 577,
+    "unknown": 0
+  },
+  "moise": {
+    "commitments": 1857,
+    "achievements": 1185,
+    "physical_items": 1251
+  },
+  "replication_identical": true,
+  "policy_identical_pairs": 30,
+  "runtime": {
+    "wall_seconds": {
+      "n": 120,
+      "mean": 6.620827494166667,
+      "sd": 3.806775004102416,
+      "median": 6.1441498,
+      "min": 1.0195218,
+      "max": 13.4584434
+    },
+    "cpu_seconds": {
+      "n": 120,
+      "mean": 1.5502604166666667,
+      "sd": 1.038622708021287,
+      "median": 1.4453125,
+      "min": 0.5,
+      "max": 8.484375
+    }
+  },
+  "audits": {
+    "principal": {
+      "matches": 120,
+      "events": 184080,
+      "actions": 172800,
+      "status": "aprovado",
+      "action_sha256": {
+        "principal-aberto-1-S0S1-0": "cef203669b7df4b569d351a68da0ebc0c1b6bc63d9b58aca2224cc8fa70edc16",
+        "principal-aberto-1-S0S1-1": "cf2fd015cc7f10048ced138edb6969a5684f4168ca4405ef36cf955a33981570",
+        "principal-aberto-1-S1S2-0": "c08bcf57e1347eda5b872f2226d2fa16eb52abe570e72289e3bb7dad81e83833",
+        "principal-aberto-1-S1S2-1": "c08bcf57e1347eda5b872f2226d2fa16eb52abe570e72289e3bb7dad81e83833",
+        "principal-aberto-2-S0S1-0": "8cb8581ed737e9fe08785cc0f81c13efb0b140d37aafae75acbc1cbb88b99928",
+        "principal-aberto-2-S0S1-1": "c661339d708a812d2719469ebfdb0d5faa39785df568423eb16bf8f462c38218",
+        "principal-aberto-2-S1S2-0": "09aedfda92ee7769bdb48cf3212dc953fb1e251072bd15d6d5fa0861f847f288",
+        "principal-aberto-2-S1S2-1": "09aedfda92ee7769bdb48cf3212dc953fb1e251072bd15d6d5fa0861f847f288",
+        "principal-aberto-3-S0S1-0": "d8a266d55fd0182267aef6b81708ff554e5824905855541b9540e5bfa52c8efa",
+        "principal-aberto-3-S0S1-1": "e637961f799358b5db5a5dbef1a84739351454ab4c57b17551e46e8172d4cd1c",
+        "principal-aberto-3-S1S2-0": "515c7a79f43db0ccd6dfc0bd2c4be7c91c409a8ebc96b44d9d2e0bd733fef93a",
+        "principal-aberto-3-S1S2-1": "515c7a79f43db0ccd6dfc0bd2c4be7c91c409a8ebc96b44d9d2e0bd733fef93a",
+        "principal-aberto-4-S0S1-0": "a31e985d3f6a38044ea10b0292ecce3f90c85d6057a973711c422b25d36adcdd",
+        "principal-aberto-4-S0S1-1": "328772429c538dad863cce09df41116e23393eb26b2b56ee1a0bd1b73f475f09",
+        "principal-aberto-4-S1S2-0": "5c35b5452cf246ce9627531b9dcd6ce687ece9d9c807742d98d1bcb1fbd311bd",
+        "principal-aberto-4-S1S2-1": "5c35b5452cf246ce9627531b9dcd6ce687ece9d9c807742d98d1bcb1fbd311bd",
+        "principal-aberto-5-S0S1-0": "ca4d259323594882160008a97a1d0910cf5ba0ee145d3d8ce50a60ecdf93d4f0",
+        "principal-aberto-5-S0S1-1": "1de0b891b5e65f6adce3785db5921450398ffdb784f0dce0948a8347b08e4282",
+        "principal-aberto-5-S1S2-0": "058ffaca409dde8c8c7b1d84f74c0c8c8d547f62026f8d54298ba1882d7fbcd2",
+        "principal-aberto-5-S1S2-1": "058ffaca409dde8c8c7b1d84f74c0c8c8d547f62026f8d54298ba1882d7fbcd2",
+        "principal-aberto-6-S0S1-0": "9df5fb5df286ab40d40b3e7310c79aecd256826c6869de3860c53fbf3491b5bd",
+        "principal-aberto-6-S0S1-1": "1de1682534b205bd0f1878063c504477bfcecbbaef190b4721f3e359dac7636d",
+        "principal-aberto-6-S1S2-0": "460eace57b38ea1da2a8454db2dde5b3096beecc59ae0470aa43dd9382a4041d",
+        "principal-aberto-6-S1S2-1": "460eace57b38ea1da2a8454db2dde5b3096beecc59ae0470aa43dd9382a4041d",
+        "principal-aberto-7-S0S1-0": "6875c03718856882789f333747073444aac19dd7409504b8ffc86e5ff60c5ee1",
+        "principal-aberto-7-S0S1-1": "be81eb9e0b9259bfbb88303afb293ea971408159deeb708c474b362c1b8d82b0",
+        "principal-aberto-7-S1S2-0": "1e1bd89003d2147ed55248215bca4bcb4d5392cec4d16c4317feeaa4e61c9025",
+        "principal-aberto-7-S1S2-1": "1e1bd89003d2147ed55248215bca4bcb4d5392cec4d16c4317feeaa4e61c9025",
+        "principal-aberto-8-S0S1-0": "7ed9e9cdd10549ee2366b86384e4fcee563dd39ff0071f9c65a71744715c1c4a",
+        "principal-aberto-8-S0S1-1": "fc82a648dde374c14489823aa3cdb6025ea01ee6b6dcec924f556159ee6b7c61",
+        "principal-aberto-8-S1S2-0": "bf74d6055abf218eba9e384df93ff86c752f31a46735dbbc63c529e3a439fa38",
+        "principal-aberto-8-S1S2-1": "bf74d6055abf218eba9e384df93ff86c752f31a46735dbbc63c529e3a439fa38",
+        "principal-aberto-9-S0S1-0": "372da847ef4f640aa6bef8b46afde70c3f581dc8d0aa6d052679fb1e438eb43d",
+        "principal-aberto-9-S0S1-1": "6a900858b3cdc408b5cefef48da89e6c2b3546463f899ce67b0a4f2eedd3d9db",
+        "principal-aberto-9-S1S2-0": "11ecc3f92953d1658428371fa448fdebdd9cc032d58f024687537cd6c4db6994",
+        "principal-aberto-9-S1S2-1": "11ecc3f92953d1658428371fa448fdebdd9cc032d58f024687537cd6c4db6994",
+        "principal-aberto-10-S0S1-0": "91645b3f4a266ead274d7a1e23357d0509bc6aab03a15472f2f46257e4abdc4d",
+        "principal-aberto-10-S0S1-1": "f9aaff70d0114f13e0d2c70f592c05b444a6b3f91e0279c9a962013a405fd20d",
+        "principal-aberto-10-S1S2-0": "25bdae575948982d455b88838d974d9b7caa2f29cc25ac0943fdcb52588d43c8",
+        "principal-aberto-10-S1S2-1": "25bdae575948982d455b88838d974d9b7caa2f29cc25ac0943fdcb52588d43c8",
+        "principal-gargalos-1-S0S1-0": "db3ac75528fe43fc19800d3969259e4ac1e906fa50b272cad0ac58870a031da0",
+        "principal-gargalos-1-S0S1-1": "b94151bfea888c37e831d4dc86a3e12d42bf5a4fccda033eac688e543168fbf6",
+        "principal-gargalos-1-S1S2-0": "7ec1f5baf67bea5cccacacb1adb904dcc8b56d9a8e713a4993e1398ceb7e67e6",
+        "principal-gargalos-1-S1S2-1": "7ec1f5baf67bea5cccacacb1adb904dcc8b56d9a8e713a4993e1398ceb7e67e6",
+        "principal-gargalos-2-S0S1-0": "c7f681b2adfe170b85e93a1f709ebc1a119569ef7bba1d7de3463fda0734e499",
+        "principal-gargalos-2-S0S1-1": "8000a58f589f05f3e58fea9f379197355e757bb083b474e3590ff312ee262e13",
+        "principal-gargalos-2-S1S2-0": "cf66021a5a4fa7623359dd9767dc7bedc104e72bfa588caabf0c05fa7f88ea29",
+        "principal-gargalos-2-S1S2-1": "cf66021a5a4fa7623359dd9767dc7bedc104e72bfa588caabf0c05fa7f88ea29",
+        "principal-gargalos-3-S0S1-0": "ebf9f40437981aa767989a6bff3f5c4c07b3243322548a73f1e8ad8e6f237dcf",
+        "principal-gargalos-3-S0S1-1": "5b3c28621b4a8ab545e1f8b73cdd533ee4fcc377ed6bbc9508ab63f2cfd103b7",
+        "principal-gargalos-3-S1S2-0": "a3a73b60a912c81489e189118e4def080380396bbad7a8823fe8e06f1c230f92",
+        "principal-gargalos-3-S1S2-1": "a3a73b60a912c81489e189118e4def080380396bbad7a8823fe8e06f1c230f92",
+        "principal-gargalos-4-S0S1-0": "f000009524145e708a3bd495f186ecd41ad3302525f9525a785880cf45852b45",
+        "principal-gargalos-4-S0S1-1": "07e1fc09647a06ed5ac7584d08ffd8de89db353198cba6db8f6a38e37b0fd905",
+        "principal-gargalos-4-S1S2-0": "c5f41626124e359aabc4e82283b9e142615a6c61279c6e5f478272988535d678",
+        "principal-gargalos-4-S1S2-1": "c5f41626124e359aabc4e82283b9e142615a6c61279c6e5f478272988535d678",
+        "principal-gargalos-5-S0S1-0": "ab090d7ceecd54fe0b4d49755542da79f2c308d8be0c8e4c434639cb0ea6365b",
+        "principal-gargalos-5-S0S1-1": "3721102bb5bbe2403dcd362dc091848b2c6582cc006886dcb2381c5728adab9c",
+        "principal-gargalos-5-S1S2-0": "83a1dc215709c0ff58d4fae579eaf8aff959c076ced16a4d1a0f56a9e6f04d34",
+        "principal-gargalos-5-S1S2-1": "83a1dc215709c0ff58d4fae579eaf8aff959c076ced16a4d1a0f56a9e6f04d34",
+        "principal-gargalos-6-S0S1-0": "30b7346b0ea1ade136650701c8ffb7e66014ede0da13534559aba16a39b5e6b6",
+        "principal-gargalos-6-S0S1-1": "cd97755bb410dc65eb171a333a23044878e3c06706c5dbaff845d8e0fcd47fe6",
+        "principal-gargalos-6-S1S2-0": "3c6243fbdd34f6889be2da3b2e45872cb44f1b5218095f99bdc763544c2eb41a",
+        "principal-gargalos-6-S1S2-1": "3c6243fbdd34f6889be2da3b2e45872cb44f1b5218095f99bdc763544c2eb41a",
+        "principal-gargalos-7-S0S1-0": "998d2e35459ea63765d028daa6875f12a4de275fc45dc1579556301573b3c633",
+        "principal-gargalos-7-S0S1-1": "02849107368db0d6ed7e0d8798f69bc7a75eecaf5258e58f3af417c1c0e045fc",
+        "principal-gargalos-7-S1S2-0": "5b31190937f8645d6d3142aea0e91eaa327d90f0181b848583a2be50ec06f809",
+        "principal-gargalos-7-S1S2-1": "5b31190937f8645d6d3142aea0e91eaa327d90f0181b848583a2be50ec06f809",
+        "principal-gargalos-8-S0S1-0": "18ecf56f07ea927755f1022b52d35f8c434ff3a385cc3af7ed345537016ca036",
+        "principal-gargalos-8-S0S1-1": "60750b8e8da1fe41d645fb36ca99ed666b1c23ca64f712502a087bf2db527ca2",
+        "principal-gargalos-8-S1S2-0": "f12ff78d797630bd52ab43c880ba5e4e86b2e4a3f4fd0947fbabc030ce99b665",
+        "principal-gargalos-8-S1S2-1": "f12ff78d797630bd52ab43c880ba5e4e86b2e4a3f4fd0947fbabc030ce99b665",
+        "principal-gargalos-9-S0S1-0": "93a97141f738bc0572c903d0119cdb987559078114b25f6db0c547320fd283f5",
+        "principal-gargalos-9-S0S1-1": "e52f6d9a635749213ab7ac89c490ca092724a472ed6539ced62dc3d6597b7b8a",
+        "principal-gargalos-9-S1S2-0": "5e1812b79def5b1be912b5c5dfe767cc49709f9e93386fd6890925f80887982d",
+        "principal-gargalos-9-S1S2-1": "5e1812b79def5b1be912b5c5dfe767cc49709f9e93386fd6890925f80887982d",
+        "principal-gargalos-10-S0S1-0": "06e17d12218401d2b1b7580325a1816bf83a42ce78aa131c3912a46d96c4092a",
+        "principal-gargalos-10-S0S1-1": "516256789ec9a697f035914949f6de94f931a1661065421d32efc7c0bfbbbf9b",
+        "principal-gargalos-10-S1S2-0": "95428a0307e50e3fcbf3dfefbb9fa348e36a1b427401208a5a8631630ff57c51",
+        "principal-gargalos-10-S1S2-1": "95428a0307e50e3fcbf3dfefbb9fa348e36a1b427401208a5a8631630ff57c51",
+        "principal-disputa-1-S0S1-0": "3e77c999cd69ada80239a5d316b04dedfa04ea582af0e116949adcfa255b4f31",
+        "principal-disputa-1-S0S1-1": "beba19fc542f19102db35a312188b0ebf016c3595b7e77a8dc6d7a5d8cad3bc6",
+        "principal-disputa-1-S1S2-0": "f77addf0bf39488c5c76f781d8177da57074d985b8c72b11f5334d40314fa9e0",
+        "principal-disputa-1-S1S2-1": "f77addf0bf39488c5c76f781d8177da57074d985b8c72b11f5334d40314fa9e0",
+        "principal-disputa-2-S0S1-0": "575776129fd7f2bed5f861e8a95c810513462ff31c8ac6f3319436e4f027ab9e",
+        "principal-disputa-2-S0S1-1": "c9b5c1329b29fe55cfca7650a4cb5e148a1dee89fc8e96c7ac67567fa6ca0438",
+        "principal-disputa-2-S1S2-0": "fb8735ff6d7c97ec2725082c3e8824d2bfe4080bf0659679d5cc7c4dcf6808b8",
+        "principal-disputa-2-S1S2-1": "fb8735ff6d7c97ec2725082c3e8824d2bfe4080bf0659679d5cc7c4dcf6808b8",
+        "principal-disputa-3-S0S1-0": "79cf754a61af71d35e27a4d293cbb687f32dd90e59ae9d79f92146d6d8acd54a",
+        "principal-disputa-3-S0S1-1": "77f9c79c8c1cb76e117982262da76d7bba4a98e0f42d2d04c5d72159849f2331",
+        "principal-disputa-3-S1S2-0": "31e8559c83a98d7e0d58d561be117e1158bd8a2e699aec71ced4f020cbd4c7fd",
+        "principal-disputa-3-S1S2-1": "31e8559c83a98d7e0d58d561be117e1158bd8a2e699aec71ced4f020cbd4c7fd",
+        "principal-disputa-4-S0S1-0": "d52ead0747c30d3337100da4c1d4fc76e5c6f20a3b3134daa5592264d5249fcf",
+        "principal-disputa-4-S0S1-1": "1f7b8455273be5a697530043ddab0842cebd626dc0ce289bcfdb521305ff7bf1",
+        "principal-disputa-4-S1S2-0": "daad3cb6f1de6a27b48512ab0bf1f63105f81ec34c6565e3ac245424cc5142dd",
+        "principal-disputa-4-S1S2-1": "daad3cb6f1de6a27b48512ab0bf1f63105f81ec34c6565e3ac245424cc5142dd",
+        "principal-disputa-5-S0S1-0": "96396fa2ae2aecd15f1582909c69454c7ca8f1a400ac60ce03b51473e51919bb",
+        "principal-disputa-5-S0S1-1": "0ab533c2d0e8764e7f93e329b5176bc2838d0ad72c909b237fae6bff2192466b",
+        "principal-disputa-5-S1S2-0": "efa23518ffc41c373580d59d47555059d484300fb3c4d8e40a0aada6867c1b8d",
+        "principal-disputa-5-S1S2-1": "efa23518ffc41c373580d59d47555059d484300fb3c4d8e40a0aada6867c1b8d",
+        "principal-disputa-6-S0S1-0": "3621f11dcb9fac543d7dad703e15af57eb27deada1f2d9357071c0696a847bba",
+        "principal-disputa-6-S0S1-1": "8d2bff9b6075d50ef3ef61c3896d5c6c51f51662ebd032f29373f9a230f573b7",
+        "principal-disputa-6-S1S2-0": "7e58c55210df8540975189acdd29f6c11f619fa09929b76d05fe3e17b48e84d9",
+        "principal-disputa-6-S1S2-1": "7e58c55210df8540975189acdd29f6c11f619fa09929b76d05fe3e17b48e84d9",
+        "principal-disputa-7-S0S1-0": "339cc2fde861f832d03a10fc5a881fb988a598482bde0b4a6b01753c9d973100",
+        "principal-disputa-7-S0S1-1": "2475a285fadc420ab0b20ed45b836418ca418732947f2874e2209adca6e7e33d",
+        "principal-disputa-7-S1S2-0": "45b6318c9eb63d5c20f0ef35b0af45452f7b9d9ad0a08115f4ce0251fa96e295",
+        "principal-disputa-7-S1S2-1": "45b6318c9eb63d5c20f0ef35b0af45452f7b9d9ad0a08115f4ce0251fa96e295",
+        "principal-disputa-8-S0S1-0": "c4efa3e9736e3ceb2a0e292493aeeb5d2ac92d432f0afdc9070f450d20c7c10e",
+        "principal-disputa-8-S0S1-1": "8259d491f1059adc3791dc7f1811c8bdb635107a930dcccd0794f290ba466c07",
+        "principal-disputa-8-S1S2-0": "eb917d030141197cfc9145d7ecb24ba760bd4ca3e40eba24468fd92ec3513748",
+        "principal-disputa-8-S1S2-1": "eb917d030141197cfc9145d7ecb24ba760bd4ca3e40eba24468fd92ec3513748",
+        "principal-disputa-9-S0S1-0": "6061e59cb50b4d5cf1d11bf5b15f4023ba0ff20dcece6777b134cef7147ba694",
+        "principal-disputa-9-S0S1-1": "477fa2bc9409f1bbf12d3feb22066db1c2f21dc8eb8c63fb32d1f64d066b08bf",
+        "principal-disputa-9-S1S2-0": "03f70b56970c819debbb182bd01897b1249adcf139bc7b12587b4a97507f1adb",
+        "principal-disputa-9-S1S2-1": "03f70b56970c819debbb182bd01897b1249adcf139bc7b12587b4a97507f1adb",
+        "principal-disputa-10-S0S1-0": "26c547a20e3742cb4c593732549e33a1f4765d0f33b60c0442fa875da938b687",
+        "principal-disputa-10-S0S1-1": "2128b447edd5f69aa3804fb764a4b3bbe30777caba51f7faea922f9c47af42ba",
+        "principal-disputa-10-S1S2-0": "430b24a261838577d429c07a5731226272ef0c7a1b6dc6a3143be971321290f0",
+        "principal-disputa-10-S1S2-1": "430b24a261838577d429c07a5731226272ef0c7a1b6dc6a3143be971321290f0"
+      }
+    },
+    "extensao": {
+      "matches": 36,
+      "events": 54806,
+      "actions": 51840,
+      "status": "aprovado",
+      "action_sha256": {
+        "extensao-aberto-1-S0S1-0": "1597a656787e2165f21751463d06dc4fad68e9acf4275bcbdee6ff11d88a5b6a",
+        "extensao-aberto-1-S0S1-1": "d2297971d4731b76a4f51aa4ee620d784c273860c473ab2dd7249eccc10edc1b",
+        "extensao-aberto-1-S1S2-0": "36492bba18ca77243261311dfc24963f36110e47ea5c6958117ab7a8c58c09ef",
+        "extensao-aberto-1-S1S2-1": "36492bba18ca77243261311dfc24963f36110e47ea5c6958117ab7a8c58c09ef",
+        "extensao-aberto-2-S0S1-0": "cc16a581d6cfece2f35de4470344efa6d318ce7c5fd60491bbd3fb4c3fa4dac6",
+        "extensao-aberto-2-S0S1-1": "e84c7f0899205b6c89ae89a0a5387bbf22ca69c15814f4d2e55aeccc3c288b6d",
+        "extensao-aberto-2-S1S2-0": "4920ccc270ebe28005fd75f51d5765ac870764826bed1c40a45228a58c8dd46d",
+        "extensao-aberto-2-S1S2-1": "4920ccc270ebe28005fd75f51d5765ac870764826bed1c40a45228a58c8dd46d",
+        "extensao-aberto-3-S0S1-0": "f81cd3e7f1da7165c6bc236eb59ae01cc4e9ea7ea44e8f86fbb4b54305d931e6",
+        "extensao-aberto-3-S0S1-1": "fe816c9230390e3c4963574afc84928b21bd7252f4ec83d831a6f4f00c4bfe79",
+        "extensao-aberto-3-S1S2-0": "2fdf8d3746701cc43c3c5b52e036ce80cd6cbdebaa88efc24809050b094a32ae",
+        "extensao-aberto-3-S1S2-1": "2fdf8d3746701cc43c3c5b52e036ce80cd6cbdebaa88efc24809050b094a32ae",
+        "extensao-gargalos-1-S0S1-0": "9819b4ef520fbc899db0668a446c7a01721b76f8532e9b85a9d2c1e049e57082",
+        "extensao-gargalos-1-S0S1-1": "50cccaeba8e078da99be7b7030a80b334bcebf47c5a52b13d3c364de800f2f50",
+        "extensao-gargalos-1-S1S2-0": "f224b123a0996b51509531d9ffe8e86e939b284a00e284991dd4dde955530c24",
+        "extensao-gargalos-1-S1S2-1": "f224b123a0996b51509531d9ffe8e86e939b284a00e284991dd4dde955530c24",
+        "extensao-gargalos-2-S0S1-0": "84da0e4c77c50179d960e5e053b06b1e3131ea0bd736ee6b80f58f209037e360",
+        "extensao-gargalos-2-S0S1-1": "d117ba9bb2e5052a73335c6de0296b2e08681a1307dc913bc127bcfaf46ce946",
+        "extensao-gargalos-2-S1S2-0": "a1aa36d6778da0fee29fcde718a87449ad4b0ee5c1ab6c3ee45222be84f97ec1",
+        "extensao-gargalos-2-S1S2-1": "a1aa36d6778da0fee29fcde718a87449ad4b0ee5c1ab6c3ee45222be84f97ec1",
+        "extensao-gargalos-3-S0S1-0": "96026afcb40c0a0579aacfe45681320d2dbc0b1ffaef41ac8955b62648399654",
+        "extensao-gargalos-3-S0S1-1": "49db5812d932bbb3661316996c0e0ca14cb6be2a391469b4e62484b3278a0f5f",
+        "extensao-gargalos-3-S1S2-0": "34ee2b30a0285677283e1bbefd852675c77c1a67454ff40c1527c16d4fd31a24",
+        "extensao-gargalos-3-S1S2-1": "34ee2b30a0285677283e1bbefd852675c77c1a67454ff40c1527c16d4fd31a24",
+        "extensao-disputa-1-S0S1-0": "47159a33808cb5920c0d549e9f5285ee1607b923e76eac3288f8cda4ec08ee0d",
+        "extensao-disputa-1-S0S1-1": "54991d75fcc6abcfa6b5761686e365a23ed9d6062ce0c6ff57022c944c0abfe9",
+        "extensao-disputa-1-S1S2-0": "073a3ed00002f67a22b7d4aef871d641afd5bebc61888451968536a48ad113ea",
+        "extensao-disputa-1-S1S2-1": "073a3ed00002f67a22b7d4aef871d641afd5bebc61888451968536a48ad113ea",
+        "extensao-disputa-2-S0S1-0": "3a6abfaa3e14638044f9861d70e9fd8e0ad517ab4422f9c179b65e53fab4d309",
+        "extensao-disputa-2-S0S1-1": "46861a6aba45999f117647e79282ed1c75c282a91922ce7027d9b3d7bf03baa8",
+        "extensao-disputa-2-S1S2-0": "1a3ef6d123a0ada50108ed8e11b4c71b9e972661e27be3ac2e0728e987ab3fb8",
+        "extensao-disputa-2-S1S2-1": "1a3ef6d123a0ada50108ed8e11b4c71b9e972661e27be3ac2e0728e987ab3fb8",
+        "extensao-disputa-3-S0S1-0": "9f941f673b888a94c3588e53ea19dfe6c4525131aad4d30ed97e6f7b3355cb74",
+        "extensao-disputa-3-S0S1-1": "edb5986b2c4731f6a77f13a810dcda06fb30282e74460e4ab06769479ae8efd6",
+        "extensao-disputa-3-S1S2-0": "95dd85201cb1e8bd10fbea131880caf4d8073610ed298582b768df1c55106797",
+        "extensao-disputa-3-S1S2-1": "95dd85201cb1e8bd10fbea131880caf4d8073610ed298582b768df1c55106797"
+      }
+    },
+    "replicacao": {
+      "matches": 6,
+      "events": 9000,
+      "actions": 8640,
+      "status": "aprovado",
+      "action_sha256": {
+        "principal-aberto-1-S0S1-0": "cef203669b7df4b569d351a68da0ebc0c1b6bc63d9b58aca2224cc8fa70edc16",
+        "principal-aberto-1-S0S1-1": "cf2fd015cc7f10048ced138edb6969a5684f4168ca4405ef36cf955a33981570",
+        "principal-gargalos-1-S0S1-0": "db3ac75528fe43fc19800d3969259e4ac1e906fa50b272cad0ac58870a031da0",
+        "principal-gargalos-1-S0S1-1": "b94151bfea888c37e831d4dc86a3e12d42bf5a4fccda033eac688e543168fbf6",
+        "principal-disputa-1-S0S1-0": "3e77c999cd69ada80239a5d316b04dedfa04ea582af0e116949adcfa255b4f31",
+        "principal-disputa-1-S0S1-1": "beba19fc542f19102db35a312188b0ebf016c3595b7e77a8dc6d7a5d8cad3bc6"
+      }
+    }
+  },
+  "scope": "Estatística descritiva: pares por mapa e semente com duas orientações. Sem teste de significância."
+}

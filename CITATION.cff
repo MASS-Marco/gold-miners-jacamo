@@ -1,10 +1,14 @@
 cff-version: 1.2.0
-message: "Material local de estudo derivado do tutorial Gold Miners do JaCaMo; consulte NOTICE.md para citar também a base oficial."
+message: "Laboratório Gold Miners com versão competitiva; consulte NOTICE.md para citar também o tutorial e as bibliotecas oficiais."
 title: "Gold Miners: laboratório de Sistemas Multiagentes"
 authors:
   - family-names: "Santos de Souza"
     given-names: "Marco Aurélio"
-version: "0.1-preparacao"
-date-released: "2026-10-09"
+  - family-names: "Gurgel Threiss"
+    given-names: "Gustavo Cézar"
+  - family-names: "Moro"
+    given-names: "Vilson"
+version: "1.0.0"
+date-released: "2026-11-10"
 type: software
-abstract: "Preparação individual para estudo: tutorial JaCaMo, verificação funcional e proposta de coordenação e organização. A competição entre duas equipes ainda não foi implementada."
+abstract: "Duas equipes de agentes Jason em um ambiente CArtAgO, com estratégias independente e coordenada, organização Moise, normas NPL e um experimento local de comunicação JaCaMo-REST. Inclui campanhas e análise reproduzível."

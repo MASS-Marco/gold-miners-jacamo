@@ -1,0 +1,4 @@
+scope delivery {
+    // O prazo é um estado da simulação, independente da velocidade do computador.
+    norm deliver_reserved : assigned(A,T) -> obligation(A,valid(T),delivered(A,T),expired(T)).
+}

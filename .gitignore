@@ -25,6 +25,7 @@
 experimentos/*
 !experimentos/README.md
 !experimentos/protocolo.json
+!experimentos/protocolo-final.json
 !experimentos/exemplo-indicadores.json
 !experimentos/evidencias/
 configuracoes/geradas/
