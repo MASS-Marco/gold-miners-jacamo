@@ -90,3 +90,7 @@ python scripts/verificar_indicadores.py
 Esses comandos são da base inicial e não executam a competição. Os arquivos numéricos de exemplo anteriores continuam identificados como ilustrativos. Consulte o [registro da preparação](docs/README-antes-da-competicao.md) e a [origem dos arquivos](docs/origem-do-tutorial.json).
 
 As dependências mantêm suas licenças. O `search.jar` do tutorial é obtido pelo lançador com conferência de integridade e não é redistribuído no pacote de fontes. O relatório acadêmico e o enunciado permanecem no acervo da disciplina; este diretório contém o laboratório e suas evidências.
+
+## Continuidade após a aula de normas — 30/11/2026
+
+O [plano de antecipação e aprendizado](docs/normas-e-aprendizado.md) relaciona a campanha ao conteúdo da aula. S2 mantém monitoramento durante a execução; a estratégia S3 e o treinamento permanecem propostas. O [aplicativo educativo independente](https://github.com/MASS-Marco/gold-miners-exploradores) publica seu próprio motor JavaScript e uma comparação reproduzível em terminal. A documentação nova não altera código, políticas ou resultados da campanha de 10/11.

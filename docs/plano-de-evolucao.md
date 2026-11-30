@@ -58,3 +58,7 @@ O Contract Net e os leilões oferecem alternativas futuras de alocação, mas a 
 O primeiro experimento da Ponte será delimitado a JaCaMo-REST: informar uma descoberta, observar a recepção e a decisão do coletor e confirmar o efeito no ambiente. O contrato identificará remetente, partida, conteúdo e prazo; os agentes terão somente a informação permitida na mesma partida. Outra plataforma dependerá de adaptador e teste posterior.
 
 Uma norma acompanhará a obrigação de concluir a entrega após a aceitação da tarefa, enquanto ela permanecer válida. O ambiente fornecerá a evidência de cumprimento. NPL distinguirá o prazo vencido da perda das condições de manutenção; planos e artefatos implementarão a recuperação ou redistribuição. O experimento ainda será desenvolvido.
+
+## Revisão de 30/11/2026
+
+A continuidade está detalhada em [Normas, antecipação e aprendizado](normas-e-aprendizado.md): separar fatores da coordenação, estimar consequências antes de assumir tarefas e só depois avaliar aprendizado com treino e teste distintos. São propostas; a política S2 avaliada permanece inalterada.
